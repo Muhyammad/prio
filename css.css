@@ -1,0 +1,87 @@
+*{
+    padding: 0;
+    margin: 0;
+    text-decoration: none;
+    list-style: none;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.nav_block{
+    width: 1280px;
+    margin:auto;
+}
+.navbar {
+    display: flex;
+    justify-content: space-between;
+}
+.navbar >  ul {
+    display: flex;
+   gap: 10px;
+}
+.logo{
+;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    font-size: 20px;
+}
+.navbar_list{
+  padding-top: 40px;
+}
+/***/
+
+.header{
+
+    width: 1280px;
+    display: flex;
+    margin: auto;
+    justify-content: space-between;
+    margin-top: 30px;
+
+}
+.header_text{
+    width: 650px;
+    height: 328px ;
+}
+.header_img_1{
+    width: 480px;
+    height: 360px;
+}
+.header_text >h3{
+    font-size: 20px;
+    margin-bottom: 20px;
+    margin-top: 20px;
+
+}
+.header_text >h1{
+    font-size: 70px;
+    margin-bottom: 20px;
+
+}
+.header_text >p{
+    font-size: 17px;
+    margin-bottom: 20px;
+
+}
+.header_text > button{
+background-color: black;
+margin-top: 50px;
+color: white;
+width: 211px;
+height: 78px;
+font-size: 20px;
+
+}
+/*  */
+
+.logo_Bar{
+
+    width: 1280px;
+    height: 130.83px;
+    margin: auto ;
+margin-top: 80px;
+}
+.logo_img{
+gap: 215px;
+    display: flex;
+
+}
